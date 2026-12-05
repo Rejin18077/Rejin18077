@@ -53,9 +53,10 @@ I'm a **computer science and AI student at Plaksha University** who enjoys build
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="Python" title="Python" width="48" height="48" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" width="48" height="48" />
   <img src="assets/skills/sql.svg" alt="SQL" title="SQL" width="52" height="52" />
+  <img src="https://skillicons.dev/icons?i=arduino" alt="Arduino" title="Arduino" width="48" height="48" />
 </p>
 
-Python · C++ · SQL
+Python · C++ · SQL · Arduino
 
 ### AI / Machine learning
 
