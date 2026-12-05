@@ -47,14 +47,73 @@ I'm a **computer science and AI student at Plaksha University** who enjoys build
 
 ## Skills & toolkit
 
-<table>
-<tr><td><b>Languages</b></td><td>Python · C++ · SQL</td></tr>
-<tr><td><b>AI &amp; ML</b></td><td>Machine learning · Deep learning · Prompt engineering · Domain adaptation</td></tr>
-<tr><td><b>Models &amp; architectures</b></td><td>CNN · RNN · LSTM · Transformers · YOLOv8 · Faster R-CNN · DANN · MedSAM-2</td></tr>
-<tr><td><b>Frameworks &amp; libraries</b></td><td>PyTorch · TensorFlow · NumPy · Pandas · Matplotlib</td></tr>
-<tr><td><b>Developer tools</b></td><td>Git · GitHub · Docker · FastAPI</td></tr>
-<tr><td><b>Core CS</b></td><td>Computer networks · Database management systems (DBMS)</td></tr>
-</table>
+### Languages
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="Python" title="Python" width="48" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" width="48" height="48" />
+  <img src="assets/skills/sql.svg" alt="SQL" title="SQL" width="52" height="52" />
+</p>
+
+Python · C++ · SQL
+
+### AI / Machine learning
+
+<p>
+  <img src="assets/skills/machine-learning.svg" alt="Machine learning" title="Machine learning" width="52" height="52" />
+  <img src="assets/skills/deep-learning.svg" alt="Deep learning" title="Deep learning" width="52" height="52" />
+  <img src="assets/skills/prompt-engineering.svg" alt="Prompt engineering" title="Prompt engineering" width="52" height="52" />
+  <img src="assets/skills/domain-adaptation.svg" alt="Domain adaptation" title="Domain adaptation" width="52" height="52" />
+</p>
+
+Machine learning · Deep learning · Prompt engineering · Domain adaptation
+
+### Models & architectures
+
+<p>
+  <img src="assets/skills/cnn.svg" alt="CNN" title="CNN" width="52" height="52" />
+  <img src="assets/skills/rnn.svg" alt="RNN" title="RNN" width="52" height="52" />
+  <img src="assets/skills/lstm.svg" alt="LSTM" title="LSTM" width="52" height="52" />
+  <img src="assets/skills/transformers.svg" alt="Transformers" title="Transformers" width="52" height="52" />
+  <img src="assets/skills/yolov8.svg" alt="YOLOv8" title="YOLOv8" width="52" height="52" />
+  <img src="assets/skills/faster-rcnn.svg" alt="Faster R-CNN" title="Faster R-CNN" width="52" height="52" />
+  <img src="assets/skills/dann.svg" alt="DANN" title="DANN" width="52" height="52" />
+  <img src="assets/skills/medsam2.svg" alt="MedSAM-2" title="MedSAM-2" width="52" height="52" />
+</p>
+
+CNN · RNN · LSTM · Transformers · YOLOv8 · Faster R-CNN · DANN · MedSAM-2
+
+### Frameworks & libraries
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch" width="48" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" title="TensorFlow" width="48" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy" width="48" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/pandas/pandas-original.svg" alt="Pandas" title="Pandas" width="48" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" title="Matplotlib" width="48" height="48" />
+</p>
+
+PyTorch · TensorFlow · NumPy · Pandas · Matplotlib
+
+### Developer tools
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="Git" title="Git" width="48" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg" alt="GitHub" title="GitHub" width="48" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="48" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/fastapi/fastapi-original.svg" alt="FastAPI" title="FastAPI" width="48" height="48" />
+</p>
+
+Git · GitHub · Docker · FastAPI
+
+### Core computer science
+
+<p>
+  <img src="assets/skills/computer-networks.svg" alt="Computer networks" title="Computer networks" width="52" height="52" />
+  <img src="assets/skills/dbms.svg" alt="Database management systems" title="Database management systems" width="52" height="52" />
+</p>
+
+Computer networks · Database management systems (DBMS)
 
 ## Beyond the code
 
