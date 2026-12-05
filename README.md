@@ -11,7 +11,6 @@
 
 I'm a **computer science and AI student at Plaksha University** who enjoys building visual models for the messy conditions of the real world. My interests span domain adaptation, medical image analysis, and taking research ideas from an experiment to something people can use.
 
-> **Currently exploring:** how models can learn from limited labels, adapt to unfamiliar environments, and make sense of challenging surgical scenes.
 
 ## Selected work
 
