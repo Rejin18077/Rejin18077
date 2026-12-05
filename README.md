@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Rejin Prasad — computer vision and machine learning" width="100%" />
+  <img src="assets/header-animated.gif" alt="Rejin Prasad — computer vision and machine learning" width="100%" />
 </p>
 
 <p align="center">
