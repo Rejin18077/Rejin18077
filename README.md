@@ -102,9 +102,10 @@ PyTorch · TensorFlow · NumPy · Pandas · Matplotlib
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg" alt="GitHub" title="GitHub" width="48" height="48" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="48" height="48" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/fastapi/fastapi-original.svg" alt="FastAPI" title="FastAPI" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" title="Next.js" width="48" height="48" />
 </p>
 
-Git · GitHub · Docker · FastAPI
+Git · GitHub · Docker · FastAPI · Next.js
 
 ### Core computer science
 
