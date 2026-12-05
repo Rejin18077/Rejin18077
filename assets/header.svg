@@ -1,12 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">Rejin Prasad — building intelligent systems that see</title>
-<desc id="desc">Dark blue geometric background with mint and violet accents.</desc>
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071525"/><stop offset="1" stop-color="#142039"/></linearGradient><linearGradient id="glow"><stop stop-color="#53f5cb"/><stop offset="1" stop-color="#9b8cff"/></linearGradient></defs>
-<rect width="1200" height="300" rx="24" fill="url(#bg)"/>
-<g fill="none" stroke="#55e9c8" stroke-opacity=".13"><path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200"/><path d="M750 0V300M810 0V300M870 0V300M930 0V300M990 0V300M1050 0V300M1110 0V300M1170 0V300"/></g>
-<circle cx="988" cy="150" r="91" fill="none" stroke="url(#glow)" stroke-width="2" opacity=".8"/><circle cx="988" cy="150" r="61" fill="none" stroke="#a898ff" stroke-width="1.5" opacity=".65"/><circle cx="988" cy="150" r="29" fill="#57e7cc" opacity=".2"/><circle cx="988" cy="150" r="7" fill="#6df9d1"/><path d="M895 150h186M988 57v186" stroke="#73e9d4" stroke-opacity=".35"/>
-<text x="64" y="71" fill="#71edcc" font-family="Arial,sans-serif" font-size="17" font-weight="bold" letter-spacing="4">COMPUTER VISION  /  MACHINE LEARNING</text>
-<text x="60" y="150" fill="#f5f8ff" font-family="Arial,sans-serif" font-size="64" font-weight="bold">Hi, I'm Rejin.</text>
-<text x="64" y="201" fill="#bcc9de" font-family="Arial,sans-serif" font-size="25">Building intelligent systems that see.</text>
-<rect x="64" y="229" width="105" height="4" rx="2" fill="url(#glow)"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+<title id="title">Rejin Prasad — computer vision and machine learning</title>
+<desc id="desc">A dark navy dashboard with a mint and violet neural network illustration.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0a1020"/><stop offset="1" stop-color="#111c35"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#67f0cf"/><stop offset="1" stop-color="#a592ff"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#7c83ef" stop-opacity=".25"/><stop offset="1" stop-color="#7c83ef" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="380" rx="24" fill="url(#bg)"/>
+<circle cx="915" cy="180" r="220" fill="url(#halo)"/>
+<path d="M0 68H1200M0 312H1200" stroke="#b8d9ff" stroke-opacity=".09"/>
+<circle cx="62" cy="37" r="5" fill="#6bf0cd"/><circle cx="81" cy="37" r="5" fill="#988af7"/><circle cx="100" cy="37" r="5" fill="#52657f"/>
+<text x="1140" y="43" text-anchor="end" fill="#94a7c4" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">REJIN / PROFILE</text>
+<text x="65" y="119" fill="#6bf0cd" font-family="Arial,sans-serif" font-size="15" font-weight="bold" letter-spacing="3">HELLO, I'M</text>
+<text x="60" y="185" fill="#f4f7ff" font-family="Arial,sans-serif" font-size="66" font-weight="bold">Rejin Prasad<tspan fill="#6bf0cd">.</tspan></text>
+<text x="65" y="229" fill="#bfcae0" font-family="Arial,sans-serif" font-size="23">Making machines see the world better.</text>
+<rect x="65" y="255" width="272" height="32" rx="16" fill="#1a3344"/><text x="82" y="276" fill="#8cf1d7" font-family="Arial,sans-serif" font-size="13" font-weight="bold" letter-spacing="1">COMPUTER VISION  /  AI</text>
+<g fill="none" stroke="#91a4ee" stroke-opacity=".32" stroke-width="2"><path d="M803 124L919 90 1020 139 1100 103M803 124L853 221 970 246 1100 202M919 90L970 163 1020 139 1100 202M853 221L970 163 970 246M970 163L1100 202"/><circle cx="970" cy="163" r="90" stroke-opacity=".14"/><circle cx="970" cy="163" r="130" stroke-opacity=".08"/></g>
+<g fill="#77ebd1"><circle cx="803" cy="124" r="6"/><circle cx="919" cy="90" r="5"/><circle cx="1020" cy="139" r="7"/><circle cx="1100" cy="103" r="4"/><circle cx="853" cy="221" r="5"/><circle cx="970" cy="246" r="6"/><circle cx="1100" cy="202" r="5"/></g><circle cx="970" cy="163" r="14" fill="#a797ff"/><circle cx="970" cy="163" r="25" fill="none" stroke="#a797ff" stroke-opacity=".45"/>
+<text x="65" y="351" fill="#8a9bb6" font-family="Arial,sans-serif" font-size="13" letter-spacing="1">RESEARCH  ·  CODE  ·  REAL-WORLD IMPACT</text>
+<text x="1135" y="351" text-anchor="end" fill="#8a9bb6" font-family="Arial,sans-serif" font-size="13">PLAKSHA UNIVERSITY  /  MOHALI</text>
 </svg>
